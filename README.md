@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0f14,100:C9A96E&height=200&section=header&text=Sergio%20Andr%C3%A9s%20Ram%C3%ADrez%20Velandia&fontSize=38&fontColor=F0EDE8&animation=twinkling&fontAlignY=38&desc=Automatizaci%C3%B3n%20con%20n8n%20%C2%B7%20Desarrollador%20Full-Stack&descSize=18&descAlignY=58&descColor=C9A96E" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0f14,100:C9A96E&height=200&section=header&text=Sergio%20Andr%C3%A9s%20Ram%C3%ADrez%20Velandia&fontSize=38&fontColor=F0EDE8&animation=twinkling&fontAlignY=38&desc=Automatizaci%C3%B3n%20con%20n8n%20%C2%B7%20Full-Stack%20%C2%B7%20An%C3%A1lisis%20de%20datos%20con%20Power%20BI&descSize=18&descAlignY=58&descColor=C9A96E" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=C9A96E&center=true&vCenter=true&width=720&lines=Automatizo+procesos+con+n8n;Construyo+con+React%2C+TypeScript+y+Firebase;Documento+todo+lo+que+aprendo+en+Moss;Busco+contrato+de+aprendizaje+en+Bogot%C3%A1" alt="Automatizo procesos con n8n, construyo con React, TypeScript y Firebase, documento lo que aprendo en Moss y busco contrato de aprendizaje en Bogotá" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=C9A96E&center=true&vCenter=true&width=720&lines=Automatizo+procesos+con+n8n;Construyo+con+React%2C+TypeScript+y+Firebase;Analizo+datos+con+SQL+y+Power+BI;Aprendo+backend+con+C%23+y+.NET" alt="Automatizo procesos con n8n, construyo con React, TypeScript y Firebase, analizo datos con SQL y Power BI y aprendo backend con C# y .NET" />
 
 [![Sitio](https://img.shields.io/badge/sergio--velandia.dev-0d0f14?style=for-the-badge&logo=googlechrome&logoColor=C9A96E)](https://sergio-velandia.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sergio-ramirezv)
@@ -15,7 +15,9 @@
 
 Automatizo lo que hoy alguien hace a mano: facturas que llegan al correo y terminan ordenadas en una hoja de cálculo, alertas que avisan solas cuando algo falla. Lo hago con **n8n**, y construyo aplicaciones web con **React, TypeScript y Firebase**.
 
-6.º semestre de Tecnología en Desarrollo de Software (Uniagustiniana, nocturno) · Inglés B2 · Busco **contrato de aprendizaje** de tiempo completo en Bogotá.
+Cuando los datos ya están ordenados, los convierto en tableros con **SQL y Power BI**: modelo en estrella, medidas en DAX y limpieza con Power Query. Ahora aprendo backend con **C#, ASP.NET Core y Entity Framework Core**.
+
+Tecnología en Desarrollo de Software (Uniagustiniana) · opción de grado en 2027-1 · Inglés intermedio.
 
 Pruebo todo antes de publicarlo. Probando las plantillas de Moss Nexus encontré montos en formato colombiano que sumaban cero, y lo corregí. Si algo no lo he probado, lo digo.
 
@@ -65,7 +67,15 @@ Pruebo todo antes de publicarlo. Probando las plantillas de Moss Nexus encontré
 <img src="https://img.shields.io/badge/Google_APIs_·_OAuth_2.0-0d0f14?style=for-the-badge&logo=google&logoColor=4285F4" alt="Google APIs con OAuth 2.0" />
 <img src="https://img.shields.io/badge/Firestore_·_Auth-0d0f14?style=for-the-badge&logo=firebase&logoColor=FFCA28" alt="Cloud Firestore y Firebase Authentication" />
 
+<img src="https://img.shields.io/badge/Power_BI_·_DAX_·_Power_Query-0d0f14?style=for-the-badge&logo=powerbi&logoColor=F2C811" alt="Power BI con DAX y Power Query" />
+<img src="https://img.shields.io/badge/SQL_Server-0d0f14?style=for-the-badge&logo=microsoftsqlserver&logoColor=CC2927" alt="SQL Server" />
+<img src="https://img.shields.io/badge/Excel-0d0f14?style=for-the-badge&logo=microsoftexcel&logoColor=217346" alt="Excel" />
+<img src="https://img.shields.io/badge/Jira-0d0f14?style=for-the-badge&logo=jira&logoColor=0052CC" alt="Jira" />
+
 <img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,firebase,mysql,docker,postman,vitest,githubactions,cloudflare,lua&theme=dark&perline=15" alt="TypeScript, JavaScript, React, Vite, Tailwind, Node.js, Express, Firebase, MySQL, Docker, Postman, Vitest, GitHub Actions, Cloudflare, Lua" />
+
+<sub>Aprendiendo ahora</sub><br/>
+<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres&theme=dark" alt="En formación: C#, .NET y PostgreSQL" />
 
 </div>
 
@@ -80,9 +90,9 @@ Mecánicas de física, rigging y animaciones con **Lua** en **Roblox Studio** pa
 
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="26" alt=""/> Ahora mismo
 
+- Diseñando **Vitae Tech**, mi propuesta de trabajo de grado: la hoja de vida digital de cada equipo de cómputo, para técnicos y empresas pequeñas. Backend en **ASP.NET Core** con **PostgreSQL**, reportes en **Power BI** y avisos con **n8n**.
+- Haciendo el certificado **Microsoft Back-End Developer** en Coursera (C#, ASP.NET Core, Entity Framework Core).
 - Probando una por una las plantillas de **Moss Nexus** en n8n real.
-- Diseñando **Vitae Tech**: la hoja de vida digital de cada equipo de cómputo, para técnicos y empresas pequeñas.
-- Curso de bases de datos en **Google Cloud**.
 
 ---
 
@@ -90,12 +100,20 @@ Mecánicas de física, rigging y animaciones con **Lua** en **Roblox Studio** pa
 
 <div align="center">
 
-![n8n](https://img.shields.io/badge/AI_Automation_Engineer_with_n8n-Coursera-EA4B71?style=flat-square)
+[![Power BI](https://img.shields.io/badge/Microsoft_Power_BI_Data_Analyst-Coursera_·_8_cursos-F2C811?style=flat-square&logo=powerbi&logoColor=black&labelColor=F2C811)](https://coursera.org/verify/professional-cert/F3AYT8PXPHI0)
 ![IBM](https://img.shields.io/badge/IBM_Full--Stack_JavaScript_Developer-Coursera-052FAD?style=flat-square)
+![n8n](https://img.shields.io/badge/AI_Automation_Engineer_with_n8n-Coursera-EA4B71?style=flat-square)
+
+[![MDA](https://img.shields.io/badge/Microsoft_Data_Analysis_with_SQL,_Excel_%26_Power_BI-Coursera-0078D4?style=flat-square)](https://coursera.org/verify/specialization/AV5H9P02DRF6)
+[![Jira](https://img.shields.io/badge/Agile_with_Atlassian_Jira-Coursera-0052CC?style=flat-square)](https://coursera.org/verify/3VCP8FI4CY1H)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-Bases_de_datos_en_la_nube-4285F4?style=flat-square)
+
 ![Postman](https://img.shields.io/badge/API_Testing_%26_Automation-Postman-FF6C37?style=flat-square)
 ![Google](https://img.shields.io/badge/Google_AI_Essentials-Coursera-4285F4?style=flat-square)
 ![Oracle](https://img.shields.io/badge/Oracle-Java_Foundations_·_MySQL_·_Database-F80000?style=flat-square)
 ![SENA](https://img.shields.io/badge/SENA_2025-Python_·_Java_·_MySQL-39A900?style=flat-square)
+
+<sub>Todas verificables en mi <a href="https://sergio-velandia.dev/mi-portafolio/">portafolio</a>.</sub>
 
 </div>
 
@@ -126,7 +144,7 @@ Mecánicas de física, rigging y animaciones con **Lua** en **Roblox Studio** pa
   <img alt="Serpiente recorriendo mis contribuciones" src="https://raw.githubusercontent.com/Sergio-Velandia/Sergio-Velandia/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </picture>
 
-**¿Tu empresa tiene procesos que se hacen a mano?** Escríbeme a [contacto@sergio-velandia.dev](mailto:contacto@sergio-velandia.dev).
+**¿Tu empresa tiene procesos que se hacen a mano, o datos que nadie mira?** Escríbeme a [contacto@sergio-velandia.dev](mailto:contacto@sergio-velandia.dev).
 
 <sub>Desde Bogotá 🇨🇴</sub>
 
