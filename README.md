@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0f14,100:C9A96E&height=200&section=header&text=Sergio%20Andr%C3%A9s%20Ram%C3%ADrez%20Velandia&fontSize=38&fontColor=F0EDE8&animation=twinkling&fontAlignY=38&desc=Automatizaci%C3%B3n%20con%20n8n%20%C2%B7%20Full-Stack%20%C2%B7%20An%C3%A1lisis%20de%20datos%20con%20Power%20BI&descSize=18&descAlignY=58&descColor=C9A96E" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0f14,100:C9A96E&height=200&section=header&text=Sergio%20Andr%C3%A9s%20Ram%C3%ADrez%20Velandia&fontSize=38&fontColor=F0EDE8&animation=twinkling&fontAlignY=38&desc=Automatizaci%C3%B3n%20con%20n8n%20%C2%B7%20Full-Stack%20con%20React%20y%20.NET%20%C2%B7%20Power%20BI&descSize=18&descAlignY=58&descColor=C9A96E" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=C9A96E&center=true&vCenter=true&width=720&lines=Automatizo+procesos+con+n8n;Construyo+con+React%2C+TypeScript+y+Firebase;Analizo+datos+con+SQL+y+Power+BI;Aprendo+backend+con+C%23+y+.NET" alt="Automatizo procesos con n8n, construyo con React, TypeScript y Firebase, analizo datos con SQL y Power BI y aprendo backend con C# y .NET" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=C9A96E&center=true&vCenter=true&width=720&lines=Automatizo+procesos+con+n8n;Construyo+con+React%2C+TypeScript+y+Firebase;Analizo+datos+con+SQL+y+Power+BI;Construyo+APIs+con+C%23+y+ASP.NET+Core" alt="Automatizo procesos con n8n, construyo con React, TypeScript y Firebase, analizo datos con SQL y Power BI y construyo APIs con C# y ASP.NET Core" />
 
 [![Sitio](https://img.shields.io/badge/sergio--velandia.dev-0d0f14?style=for-the-badge&logo=googlechrome&logoColor=C9A96E)](https://sergio-velandia.dev)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sergio-ramirezv)
@@ -15,7 +15,7 @@
 
 Automatizo lo que hoy alguien hace a mano: facturas que llegan al correo y terminan ordenadas en una hoja de cálculo, alertas que avisan solas cuando algo falla. Lo hago con **n8n**, y construyo aplicaciones web con **React, TypeScript y Firebase**.
 
-Cuando los datos ya están ordenados, los convierto en tableros con **SQL y Power BI**: modelo en estrella, medidas en DAX y limpieza con Power Query. Ahora aprendo backend con **C#, ASP.NET Core y Entity Framework Core**.
+Cuando los datos ya están ordenados, los convierto en tableros con **SQL y Power BI**: modelo en estrella, medidas en DAX y limpieza con Power Query. En el backend trabajo con **C#, ASP.NET Core y Entity Framework Core**: APIs web, bases de datos relacionales y autenticación.
 
 Tecnología en Desarrollo de Software (Uniagustiniana) · opción de grado en 2027-1 · Inglés intermedio.
 
@@ -72,10 +72,10 @@ Pruebo todo antes de publicarlo. Probando las plantillas de Moss Nexus encontré
 <img src="https://img.shields.io/badge/Excel-0d0f14?style=for-the-badge&logo=microsoftexcel&logoColor=217346" alt="Excel" />
 <img src="https://img.shields.io/badge/Jira-0d0f14?style=for-the-badge&logo=jira&logoColor=0052CC" alt="Jira" />
 
-<img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,nodejs,express,firebase,mysql,docker,postman,vitest,githubactions,cloudflare,lua&theme=dark&perline=15" alt="TypeScript, JavaScript, React, Vite, Tailwind, Node.js, Express, Firebase, MySQL, Docker, Postman, Vitest, GitHub Actions, Cloudflare, Lua" />
+<img src="https://skillicons.dev/icons?i=ts,js,react,vite,tailwind,cs,dotnet,nodejs,express,firebase,mysql,docker,postman,vitest,githubactions,cloudflare,lua&theme=dark&perline=17" alt="TypeScript, JavaScript, React, Vite, Tailwind, C#, .NET, Node.js, Express, Firebase, MySQL, Docker, Postman, Vitest, GitHub Actions, Cloudflare, Lua" />
 
 <sub>Aprendiendo ahora</sub><br/>
-<img src="https://skillicons.dev/icons?i=cs,dotnet,postgres&theme=dark" alt="En formación: C#, .NET y PostgreSQL" />
+<img src="https://skillicons.dev/icons?i=postgres&theme=dark" alt="En formación: PostgreSQL" />
 
 </div>
 
@@ -91,7 +91,8 @@ Mecánicas de física, rigging y animaciones con **Lua** en **Roblox Studio** pa
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/High%20Voltage.png" width="26" alt=""/> Ahora mismo
 
 - Diseñando **Vitae Tech**, mi propuesta de trabajo de grado: la hoja de vida digital de cada equipo de cómputo, para técnicos y empresas pequeñas. Backend en **ASP.NET Core** con **PostgreSQL**, reportes en **Power BI** y avisos con **n8n**.
-- Haciendo el certificado **Microsoft Back-End Developer** en Coursera (C#, ASP.NET Core, Entity Framework Core).
+- Terminando el certificado **Microsoft Full-Stack Developer** en Coursera.
+- Aprendiendo **PostgreSQL** para Vitae Tech.
 - Probando una por una las plantillas de **Moss Nexus** en n8n real.
 
 ---
@@ -100,6 +101,7 @@ Mecánicas de física, rigging y animaciones con **Lua** en **Roblox Studio** pa
 
 <div align="center">
 
+[![Back-End](https://img.shields.io/badge/Microsoft_Back--End_Developer-Coursera_·_8_cursos-512BD4?style=flat-square&logo=dotnet&logoColor=white)](https://coursera.org/verify/professional-cert/4QCQBW8KCE8H)
 [![Power BI](https://img.shields.io/badge/Microsoft_Power_BI_Data_Analyst-Coursera_·_8_cursos-F2C811?style=flat-square&logo=powerbi&logoColor=black&labelColor=F2C811)](https://coursera.org/verify/professional-cert/F3AYT8PXPHI0)
 ![IBM](https://img.shields.io/badge/IBM_Full--Stack_JavaScript_Developer-Coursera-052FAD?style=flat-square)
 ![n8n](https://img.shields.io/badge/AI_Automation_Engineer_with_n8n-Coursera-EA4B71?style=flat-square)
