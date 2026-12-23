@@ -22,7 +22,7 @@ Desarrollador **full-stack junior**: construyo APIs con **C# y ASP.NET Core** e 
 
 | Proyecto | Stack | Lo destacable | |
 |---|---|---|:-:|
-| 💻 **Vitae Tech** · historial de mantenimiento de equipos *(trabajo de grado, en construcción)* | `ASP.NET Core` `EF Core` `PostgreSQL` `React` | Acceso por roles con pruebas de seguridad entre empresas | 🛠️ |
+| 💻 **Vitae Tech** · historial de mantenimiento de equipos *(trabajo de grado, v0.4.0, en desarrollo)* | `ASP.NET Core` `EF Core` `PostgreSQL` `React` | Cada empresa ve solo lo suyo, el historial no se puede borrar y más de 550 pruebas corren en cada cambio | [Código](https://github.com/Sergio-Velandia/Vitae-Tech) · [Versión](https://github.com/Sergio-Velandia/Vitae-Tech/releases/tag/v0.4.0) |
 | 🔗 **Moss Nexus** · flujos de n8n listos para copiar | `n8n` `Docker` `Google APIs` | 13 flujos, 9 verificados en una instancia real | [Demo](https://sergio-velandia.dev/Moss-Nexus/) · [Código](https://github.com/Sergio-Velandia/Moss-Nexus) |
 | 🍲 **Moss Taste** · recetario familiar con cuentas | `React` `TypeScript` `Firestore` | Reglas de seguridad por usuario; calcula cuánto comprar y cuánto cuesta en COP | [Demo](https://sergio-velandia.dev/Moss-Taste/) · [Código](https://github.com/Sergio-Velandia/Moss-Taste) |
 | 🌿 **Moss** · biblioteca técnica personal | `React` `TypeScript` `Vitest` `GitHub Actions` | Componentes en vivo, pruebas automáticas y CI | [Demo](https://sergio-velandia.dev/Moss/) · [Código](https://github.com/Sergio-Velandia/Moss) |
