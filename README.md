@@ -27,6 +27,10 @@ Desarrollador **full-stack junior**: construyo APIs con **C# y ASP.NET Core** e 
 | 🍲 **Moss Taste** · recetario familiar con cuentas | `React` `TypeScript` `Firestore` | Reglas de seguridad por usuario; calcula cuánto comprar y cuánto cuesta en COP | [Demo](https://sergio-velandia.dev/Moss-Taste/) · [Código](https://github.com/Sergio-Velandia/Moss-Taste) |
 | 🌿 **Moss** · biblioteca técnica personal | `React` `TypeScript` `Vitest` `GitHub Actions` | Componentes en vivo, pruebas automáticas y CI | [Demo](https://sergio-velandia.dev/Moss/) · [Código](https://github.com/Sergio-Velandia/Moss) |
 
+### 🤝 Open source
+
+- [**agents-md-pack #22**](https://github.com/jains99/agents-md-pack/pull/22) · escribí el ejemplo de guía para proyectos **ASP.NET Core y .NET 10**. Revisado e integrado por el autor en diciembre de 2026.
+
 ### <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Hammer%20and%20Wrench.png" width="24" alt=""/> Stack
 
 <div align="center">
